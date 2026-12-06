@@ -248,3 +248,4 @@ Workflow automation|[Temporal](https://temporal.io/)|Workflows as code platform|
 
 ## Useful Links
 - Great [article](https://rajko-rad.medium.com/the-rise-of-open-source-challengers-4a3d93932425) on open-source challengers by Rajko Radovanovic
+- [clearlydefined-oss-licenses-mcp](https://github.com/theluckystrike/clearlydefined-oss-licenses-mcp) - Zero-key MCP server for open-source SPDX license compliance via ClearlyDefined.
