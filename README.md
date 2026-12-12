@@ -248,3 +248,4 @@ Workflow automation|[Temporal](https://temporal.io/)|Workflows as code platform|
 
 ## Useful Links
 - Great [article](https://rajko-rad.medium.com/the-rise-of-open-source-challengers-4a3d93932425) on open-source challengers by Rajko Radovanovic
+- [Zapier vs Make vs n8n: a hands-on comparison](https://honokasoftware-ai.github.io/automation-tools/zapier-vs-make-vs-n8n.html) comparing the open-source n8n against Zapier and Make for workflow automation
